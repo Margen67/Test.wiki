@@ -1,5 +1,5 @@
 Welcome to the Test wiki!
 
-[meme](openrct2-coding-style)
+[meme][openrct2-coding-style]
 
- [openrct2-coding-style]: [[Coding-Style]]
+ [openrct2-coding-style]: [[test]]
