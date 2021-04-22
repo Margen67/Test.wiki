@@ -1,5 +1,5 @@
 Welcome to the Test wiki!
 
-[meme](ida/e)
+[meme](openrct2-coding-style)
 
- [ida]: https://www.hex-rays.com/products/ida/
+ [openrct2-coding-style]: [[Coding-Style]]
