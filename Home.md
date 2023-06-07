@@ -4,4 +4,3 @@ Welcome to the Test wiki!
 
  [openrct2-coding-style]: test
 Test
-Test
